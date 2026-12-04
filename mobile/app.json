@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Tips",
+    "slug": "Tips",
+    "version": "1.2.3",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3e04c3"
+    },
+    "ios": {
+      "buildNumber": "1.0.0",
+      "supportsTablet": true,
+      "bundleIdentifier": "ng.com.quizcash.tips"
+    },
+    "android": {
+      "versionCode": 23,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3e04c3"
+      },
+      "permissions": [
+        "WAKE_LOCK",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "package": "ng.com.quizcash.tips"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "11ca70e6-ad44-4c5c-b975-3e753a6cdb48"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#ffffff",
+          "defaultChannel": "default",
+          "sounds": [
+            "./assets/notification_sound.mp3",
+            "./assets/notification_sound_other.mp3"
+          ],
+          "enableBackgroundRemoteNotifications": false
+        }
+      ]
+    ]
+ 
+  }
+}

@@ -1,0 +1,8 @@
+mobile/node_modules/
+mobile/.expo/
+mobile/.env
+mobile/dist/
+mobile/web-build/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/payment/secrets.php
